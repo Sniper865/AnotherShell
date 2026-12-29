@@ -1,0 +1,68 @@
+ANOTHERSHELL LICENSE
+Copyright (c) 2026 Sniper865. All rights reserved.
+
+(Versión en español más abajo.)
+
+1. Permission. You may download, install and use AnotherShell free of charge on
+   any computer you own or are allowed to manage.
+
+2. Restrictions. Without the author's prior written permission you may not:
+   a) copy or redistribute AnotherShell, except for your own backups. You may
+      share a link to the official download page;
+   b) sell, rent or sublicense it, or include it in another product;
+   c) modify it or create works based on it;
+   d) decompile, disassemble or reverse engineer it, except where the law allows
+      this regardless of this restriction;
+   e) remove its name or its copyright notices, or present it as your own.
+
+3. Ownership. AnotherShell is licensed, not sold. It is not open source, and no
+   right to its source code is granted. The author keeps every right not
+   expressly granted here.
+
+4. Third-party components. Fonts, images and libraries included in AnotherShell
+   keep their own licenses, listed in THIRD-PARTY.txt. Nothing in this license
+   limits the rights those licenses give you.
+
+5. No warranty. AnotherShell is provided "as is", without warranty of any kind,
+   express or implied. It changes how Windows starts and looks: use it at your
+   own risk.
+
+6. Liability. To the extent permitted by law, the author is not liable for any
+   damage arising from the use of AnotherShell or the inability to use it.
+
+7. Termination. This license ends if you breach it. You must then stop using
+   AnotherShell and delete your copies.
+
+
+LICENCIA DE ANOTHERSHELL
+Copyright (c) 2026 Sniper865. Todos los derechos reservados.
+
+1. Permiso. Puedes descargar, instalar y usar AnotherShell gratis en cualquier
+   equipo que sea tuyo o que tengas permiso para administrar.
+
+2. Límites. Sin permiso previo y por escrito del autor no puedes:
+   a) copiarlo ni redistribuirlo, salvo para tus propias copias de seguridad.
+      Sí puedes compartir un enlace a la página oficial de descarga;
+   b) venderlo, alquilarlo, sublicenciarlo ni incluirlo en otro producto;
+   c) modificarlo ni crear obras basadas en él;
+   d) descompilarlo, desensamblarlo ni aplicarle ingeniería inversa, salvo
+      cuando la ley lo permita a pesar de este límite;
+   e) quitar su nombre o sus avisos de autoría, ni presentarlo como tuyo.
+
+3. Propiedad. AnotherShell se licencia, no se vende. No es de código abierto y
+   no se concede ningún derecho sobre su código fuente. El autor conserva todos
+   los derechos que no se conceden aquí de forma expresa.
+
+4. Componentes de terceros. Las letras, imágenes y bibliotecas incluidas
+   conservan sus licencias, que están en THIRD-PARTY.txt. Nada de esta licencia
+   limita los derechos que te dan aquellas.
+
+5. Sin garantía. AnotherShell se ofrece «tal cual», sin garantías de ningún
+   tipo, expresas o implícitas. Cambia cómo arranca y cómo se ve Windows: úsalo
+   bajo tu responsabilidad.
+
+6. Responsabilidad. En la medida en que lo permita la ley, el autor no responde
+   de los daños derivados de usar AnotherShell o de no poder usarlo.
+
+7. Fin. Esta licencia termina si la incumples. En ese caso tienes que dejar de
+   usar AnotherShell y borrar tus copias.

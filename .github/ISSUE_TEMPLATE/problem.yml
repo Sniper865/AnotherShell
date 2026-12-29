@@ -1,0 +1,34 @@
+name: Problem · Fallo
+description: Something does not work · Algo no funciona
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens? · ¿Qué pasa?
+      description: What you did, what you expected and what happened. · Qué hiciste, qué esperabas y qué pasó.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AnotherShell version · Versión de AnotherShell
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version · Versión de Windows
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Is it replacing Explorer? · ¿Sustituye al Explorador?
+      options:
+        - Yes · Sí
+        - No
+    validations:
+      required: true

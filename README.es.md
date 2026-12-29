@@ -1,0 +1,90 @@
+<div align="center">
+
+<img src="imagenes/logo.png" width="112" alt="Logo de AnotherShell">
+
+# AnotherShell
+
+**Un shell para Windows 11, ligero y totalmente a tu gusto.**
+
+[English](README.md) · **Español**
+
+[**Descargar**](../../releases/latest) · [Cambios](CHANGELOG.md) · [Avisar de un fallo](../../issues/new/choose) · [Licencia](LICENSE.txt)
+
+<img src="imagenes/personalizar.png" width="860" alt="Ventana para personalizar AnotherShell">
+
+</div>
+
+AnotherShell trae su propia barra, isla dinámica, menú Inicio, escritorio y configuración. Puede abrirse en lugar del Explorador de Windows al entrar, o funcionar por encima de él. Está escrito en Rust y no lleva ningún motor web dentro.
+
+> [!NOTE]
+> Por ahora la interfaz está **solo en español**.
+
+## Qué hace
+
+- **Barra y dock**: cada pieza donde quieras y en todas las pantallas. Avisos en los iconos, progreso de las descargas y miniaturas.
+- **Isla**: música, volumen, avisos y temporizadores.
+- **Inicio y buscador**: tus apps, archivos, ajustes y cuentas rápidas.
+- **Ventanas**: acoplarlas con sugerencias, otro Alt + Tab, Win + Tab y escritorios virtuales.
+- **Sonido**: el volumen de cada app y por qué salida o entrada va. Funciona con Voicemeeter.
+- **Portapapeles y capturas**: historial de textos e imágenes, solo en memoria.
+- **Notificaciones**: un historial que nunca se escribe en el disco.
+- **Configuración propia**: pantalla, Wi-Fi, luz nocturna, apps predeterminadas, programas de inicio, actualizaciones y más.
+- **Tu estilo**: estilos completos, colores, letras, iconos, punteros, widgets y animaciones. Lo que no uses se apaga.
+
+Algunas de estas funciones solo actúan cuando AnotherShell sustituye al Explorador; con él abierto las sigue atendiendo Windows.
+
+## Fotos
+
+**Estilos de la barra**
+
+<img src="imagenes/barras.png" alt="Cinco estilos de la barra">
+
+**Isla, portapapeles, calendario y temporizador**
+
+<img src="imagenes/paneles.png" alt="Paneles de isla, portapapeles, calendario y temporizador">
+
+**Widgets del escritorio**
+
+<img src="imagenes/widgets.png" alt="Widgets de reloj, música y rendimiento">
+
+| Colores y letra | Isla |
+|:---:|:---:|
+| <img src="imagenes/colores.png" alt="Colores y letra"> | <img src="imagenes/isla.png" alt="Isla"> |
+| **Configuración** | **Instalador** |
+| <img src="imagenes/configuracion.png" alt="Configuración"> | <img src="imagenes/instalar.png" alt="Instalador"> |
+
+## Instalar
+
+1. Descarga `AnotherShell-Setup.exe` desde [Releases](../../releases/latest).
+2. Ábrelo normal, **no** como administrador.
+3. Elige si quieres usarlo en lugar del Explorador y escoge un estilo.
+
+El instalador aún no va firmado, así que SmartScreen puede avisarte. Cada versión indica su SHA-256 para que compruebes la descarga:
+
+```powershell
+Get-FileHash .\AnotherShell-Setup.exe
+```
+
+Para actualizar, abre el instalador nuevo. Tus ajustes se conservan.
+
+**Requisitos:** Windows 11 de 64 bits. De momento solo se ha probado en la versión 25H2.
+
+## Volver al Explorador
+
+- **Desinstálalo** desde las aplicaciones de Windows o desde los ajustes de AnotherShell.
+- Si falla dos veces seguidas al abrirse, el Explorador vuelve solo.
+- Si no llegas a los ajustes: pulsa Ctrl + Alt + Supr, cierra la sesión y mantén pulsada **Mayús** mientras entras.
+
+Sin el Explorador no se abren la Configuración de Windows, la Tienda ni algunas de sus apps.
+
+## Privacidad
+
+Sin cuenta, sin anuncios y sin telemetría. Solo se conecta para lo que lo necesita: la letra (manda título y artista a lrclib.net), el tiempo (manda la ciudad que elijas a open-meteo.com) y la prueba de velocidad (Cloudflare). Tus ajustes se quedan en tu equipo, en `%USERPROFILE%\.anothershell`.
+
+## Licencia
+
+AnotherShell es gratis, pero **no es de código abierto**. Todos los derechos reservados. No se puede modificar, revender ni redistribuir. Lee la [licencia](LICENSE.txt).
+
+Los componentes de terceros conservan sus licencias, que están en [THIRD-PARTY.txt](THIRD-PARTY.txt).
+
+Windows es una marca de Microsoft Corporation. AnotherShell no tiene relación con Microsoft.

@@ -1,0 +1,6 @@
+# Solo la portada: ni programas ni código.
+*.exe
+*.dll
+*.rs
+*.toml
+*.ps1
