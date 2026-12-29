@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.3.1
+
+**English**
+
+- Fixed: right-clicking an app in the hidden icons panel closed the panel when the app showed its menu.
+
+**Español**
+
+- Arreglado: al hacer clic derecho en una app del panel de iconos ocultos, el panel se cerraba cuando la app enseñaba su menú.
+
 ## 1.3.0
 
 **English**
