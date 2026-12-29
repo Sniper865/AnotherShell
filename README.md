@@ -21,7 +21,7 @@ AnotherShell gives you its own taskbar, dynamic island, Start menu, desktop and 
 - **Taskbar and dock**: put every piece where you want it, on every screen. App badges, download progress and window previews.
 - **Island**: music, volume, notices and timers.
 - **Start and search**: your apps, files, settings and quick sums.
-- **Windows**: snapping with suggestions, a new Alt + Tab, Win + Tab and virtual desktops.
+- **Windows**: snapping with layouts and suggestions, a new Alt + Tab, Win + Tab and virtual desktops.
 - **Sound**: volume for each app, and which output or input each one uses. Works with Voicemeeter.
 - **Clipboard and screenshots**: history with text and images, kept in memory only.
 - **Notifications**: a history that is never written to disk.

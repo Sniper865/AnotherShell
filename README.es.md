@@ -21,7 +21,7 @@ AnotherShell trae su propia barra, isla dinámica, menú Inicio, escritorio y co
 - **Barra y dock**: cada pieza donde quieras y en todas las pantallas. Avisos en los iconos, progreso de las descargas y miniaturas.
 - **Isla**: música, volumen, avisos y temporizadores.
 - **Inicio y buscador**: tus apps, archivos, ajustes y cuentas rápidas.
-- **Ventanas**: acoplarlas con sugerencias, otro Alt + Tab, Win + Tab y escritorios virtuales.
+- **Ventanas**: acoplarlas con diseños y sugerencias, otro Alt + Tab, Win + Tab y escritorios virtuales.
 - **Sonido**: el volumen de cada app y por qué salida o entrada va. Funciona con Voicemeeter.
 - **Portapapeles y capturas**: historial de textos e imágenes, solo en memoria.
 - **Notificaciones**: un historial que nunca se escribe en el disco.

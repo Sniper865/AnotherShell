@@ -1,5 +1,23 @@
 # Changes · Cambios
 
+## 1.2.1
+
+**English**
+
+- Games: add any game to the library by hand, with its own name and cover.
+- Snap layouts: drag a window to the top, press Win + Z or right-click the maximize button, and choose from eight layouts. They work when AnotherShell replaces Explorer.
+- Desktop widgets: ten ready-made sets, lock them in place, put them back or reset their look.
+- Fixed: the island and the snap suggestions stayed on screen after maximizing a window.
+- Fixed: the magnifier effect on the taskbar stopped working after choosing a style.
+
+**Español**
+
+- Juegos: añade a mano cualquier juego a la biblioteca, con su nombre y su portada.
+- Diseños para acoplar: arrastra una ventana hasta arriba, pulsa Win + Z o haz clic derecho en el botón de maximizar, y elige entre ocho. Funcionan cuando AnotherShell sustituye al Explorador.
+- Widgets del escritorio: diez conjuntos listos, bloquearlos en su sitio, recolocarlos o restablecer su aspecto.
+- Arreglado: la isla y las sugerencias al acoplar se quedaban en pantalla al maximizar una ventana.
+- Arreglado: el efecto lupa de la barra dejaba de funcionar al elegir un estilo.
+
 ## 1.1.0
 
 **English**
