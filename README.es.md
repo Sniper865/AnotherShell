@@ -20,12 +20,12 @@ AnotherShell trae su propia barra, isla dinámica, menú Inicio, escritorio y co
 
 - **Barra y dock**: cada pieza donde quieras y en todas las pantallas. Avisos en los iconos, progreso de las descargas y miniaturas.
 - **Isla**: música, volumen, avisos y temporizadores.
-- **Inicio y buscador**: tus apps, archivos, ajustes y cuentas rápidas.
+- **Inicio y buscador**: tus apps, ajustes, cuentas rápidas y los archivos de todos los discos.
 - **Ventanas**: acoplarlas con diseños y sugerencias, otro Alt + Tab, Win + Tab y escritorios virtuales.
-- **Sonido**: el volumen de cada app y por qué salida o entrada va. Funciona con Voicemeeter.
+- **Sonido**: un mezclador con el volumen de cada app y por qué salida o entrada va. Funciona con Voicemeeter.
 - **Portapapeles y capturas**: historial de textos e imágenes, solo en memoria.
 - **Notificaciones**: un historial que nunca se escribe en el disco.
-- **Configuración propia**: pantalla, Wi-Fi, luz nocturna, apps predeterminadas, programas de inicio, actualizaciones y más.
+- **Configuración propia**: pantalla, Wi-Fi, Bluetooth, luz nocturna, apps predeterminadas, programas de inicio, actualizaciones y más.
 - **Tu estilo**: estilos completos, colores, letras, iconos, punteros, widgets y animaciones. Lo que no uses se apaga.
 
 Algunas de estas funciones solo actúan cuando AnotherShell sustituye al Explorador; con él abierto las sigue atendiendo Windows.
@@ -93,7 +93,7 @@ Sin el Explorador no se abren la Configuración de Windows, la Tienda ni algunas
 
 ## Privacidad
 
-Sin cuenta, sin anuncios y sin telemetría. Solo se conecta para lo que lo necesita: la letra (manda título y artista a lrclib.net), el tiempo (manda la ciudad que elijas a open-meteo.com) y la prueba de velocidad (Cloudflare). Tus ajustes se quedan en tu equipo, en `%USERPROFILE%\.anothershell`.
+Sin cuenta, sin anuncios y sin telemetría. Solo se conecta para lo que lo necesita: la letra (manda título y artista a lrclib.net), el tiempo (manda la ciudad que elijas a open-meteo.com), la prueba de velocidad (Cloudflare) y el aviso de versiones nuevas (pregunta a GitHub cuál es la última; viene apagado). Tus ajustes se quedan en tu equipo, en `%USERPROFILE%\.anothershell`.
 
 ## Licencia
 

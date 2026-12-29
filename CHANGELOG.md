@@ -1,5 +1,27 @@
 # Changes · Cambios
 
+## 1.3.0
+
+**English**
+
+- Volume mixer: now a window of its own, with its own taskbar button. One column for the whole PC, one for the microphone and one for each app, with live levels.
+- File search: look for files and folders by name on every drive, without Explorer.
+- Bluetooth: find, pair and remove devices from AnotherShell's settings.
+- Window previews: they show the buttons apps add, such as pause or next, when AnotherShell replaces Explorer.
+- Other programs' bars: the space they reserve at the edge of the screen is respected when AnotherShell replaces Explorer.
+- New version notice: checks GitHub once a day. It is off by default and never downloads anything by itself.
+- Fixed: the side menus overlapped on screens with little height or high scaling.
+
+**Español**
+
+- Mezclador de volumen: ahora es una ventana aparte, con su propio botón en la barra. Una columna para todo el PC, otra para el micrófono y una por programa, con el nivel en vivo.
+- Búsqueda de archivos: busca archivos y carpetas por nombre en todos los discos, sin el Explorador.
+- Bluetooth: busca, empareja y quita dispositivos desde los ajustes de AnotherShell.
+- Miniaturas de ventanas: muestran los botones que ponen las apps, como pausa o siguiente, cuando AnotherShell sustituye al Explorador.
+- Barras de otros programas: se respeta el sitio que reservan en el borde de la pantalla cuando AnotherShell sustituye al Explorador.
+- Aviso de versiones nuevas: mira en GitHub una vez al día. Viene apagado y nunca descarga nada por su cuenta.
+- Arreglado: los menús laterales se pisaban en pantallas con poca altura o con mucha escala.
+
 ## 1.2.1
 
 **English**

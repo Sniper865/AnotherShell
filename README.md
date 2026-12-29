@@ -20,12 +20,12 @@ AnotherShell gives you its own taskbar, dynamic island, Start menu, desktop and 
 
 - **Taskbar and dock**: put every piece where you want it, on every screen. App badges, download progress and window previews.
 - **Island**: music, volume, notices and timers.
-- **Start and search**: your apps, files, settings and quick sums.
+- **Start and search**: your apps, settings, quick sums, and files on every drive.
 - **Windows**: snapping with layouts and suggestions, a new Alt + Tab, Win + Tab and virtual desktops.
-- **Sound**: volume for each app, and which output or input each one uses. Works with Voicemeeter.
+- **Sound**: a mixer with the volume of each app, and which output or input each one uses. Works with Voicemeeter.
 - **Clipboard and screenshots**: history with text and images, kept in memory only.
 - **Notifications**: a history that is never written to disk.
-- **Its own settings**: display, Wi-Fi, night light, default apps, startup apps, updates and more.
+- **Its own settings**: display, Wi-Fi, Bluetooth, night light, default apps, startup apps, updates and more.
 - **Your style**: complete styles, colors, fonts, icons, pointers, widgets and animations. Turn off anything you don't use.
 
 Some of these features work only when AnotherShell replaces Explorer; with Explorer running, Windows keeps handling them.
@@ -93,7 +93,7 @@ Without Explorer, the Windows Settings app, the Store and some Store apps don't 
 
 ## Privacy
 
-No account, no ads and no telemetry. It goes online only for features that need it: lyrics (sends the song title and artist to lrclib.net), weather (sends the city you choose to open-meteo.com) and the speed test (Cloudflare). Your settings stay on your PC, in `%USERPROFILE%\.anothershell`.
+No account, no ads and no telemetry. It goes online only for features that need it: lyrics (sends the song title and artist to lrclib.net), weather (sends the city you choose to open-meteo.com), the speed test (Cloudflare) and the new version notice (asks GitHub for the latest version; off by default). Your settings stay on your PC, in `%USERPROFILE%\.anothershell`.
 
 ## License
 
