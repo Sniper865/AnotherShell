@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.1.0
+
+**English**
+
+- The whole program is now in English too. It follows the Windows language, and you can change it in Customize → System → Advanced, or in the installer.
+- Dates and the time in words adapt to the language.
+
+**Español**
+
+- Todo el programa está también en inglés. Sigue el idioma de Windows y se puede cambiar en Personalizar → Sistema → Avanzado, o en el instalador.
+- Las fechas y la hora en palabras se adaptan al idioma.
+
 ## 1.0.0
 
 **English**

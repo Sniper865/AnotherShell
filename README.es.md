@@ -16,9 +16,6 @@
 
 AnotherShell trae su propia barra, isla dinámica, menú Inicio, escritorio y configuración. Puede abrirse en lugar del Explorador de Windows al entrar, o funcionar por encima de él. Está escrito en Rust y no lleva ningún motor web dentro.
 
-> [!NOTE]
-> Por ahora la interfaz está **solo en español**.
-
 ## Qué hace
 
 - **Barra y dock**: cada pieza donde quieras y en todas las pantallas. Avisos en los iconos, progreso de las descargas y miniaturas.
@@ -32,6 +29,23 @@ AnotherShell trae su propia barra, isla dinámica, menú Inicio, escritorio y co
 - **Tu estilo**: estilos completos, colores, letras, iconos, punteros, widgets y animaciones. Lo que no uses se apaga.
 
 Algunas de estas funciones solo actúan cuando AnotherShell sustituye al Explorador; con él abierto las sigue atendiendo Windows.
+
+## Rendimiento
+
+Procesador y memoria tal como los cuenta la pestaña Procesos del Administrador de tareas:
+
+| Qué está haciendo | CPU | Memoria |
+|:---|---:|---:|
+| **En reposo** | **0,1 %** | **16 MB** |
+| Ventana de ajustes abierta, sin tocarla | 0,2 % | 26 MB |
+| Aplicando un estilo completo cada segundo | 2 % | 30 MB |
+| Arrastrando un ajuste sin parar | 3 % | 33 MB |
+
+Diez segundos después de cerrar los ajustes: 0,1 % y 23 MB.
+
+**Cómo se ha medido:** versión 1.1.0 en un Ryzen 7 9800X3D (16 hilos) con dos pantallas 1080p y Windows 11 25H2, con las mismas fórmulas que el Administrador de tareas. Ajustes casi de serie, sin apps fijadas ni otras apps en ese escritorio. Medias de varias pasadas de 10 a 30 segundos, redondeadas.
+
+Es una referencia, no una promesa. Un procesador más lento dará porcentajes más altos, y suman las apps abiertas, la música, más pantallas, los widgets o las animaciones de fondo. Contando la memoria que comparte con otros programas, el total es de 54 MB en reposo y hasta 82 MB al cambiar ajustes.
 
 ## Fotos
 

@@ -10,14 +10,11 @@
 
 [**Download**](../../releases/latest) · [Changes](CHANGELOG.md) · [Report a problem](../../issues/new/choose) · [License](LICENSE.txt)
 
-<img src="imagenes/personalizar.png" width="860" alt="AnotherShell customization window">
+<img src="imagenes/en/personalizar.png" width="860" alt="AnotherShell customization window">
 
 </div>
 
 AnotherShell gives you its own taskbar, dynamic island, Start menu, desktop and settings. It can take the place of Windows Explorer when you sign in, or run on top of it. It is written in Rust, with no web engine inside.
-
-> [!NOTE]
-> The interface is in **Spanish only** for now.
 
 ## What it does
 
@@ -33,25 +30,42 @@ AnotherShell gives you its own taskbar, dynamic island, Start menu, desktop and 
 
 Some of these features work only when AnotherShell replaces Explorer; with Explorer running, Windows keeps handling them.
 
+## Performance
+
+CPU and memory as the Processes tab of Task Manager counts them:
+
+| What it is doing | CPU | Memory |
+|:---|---:|---:|
+| **Idle** | **0.1 %** | **16 MB** |
+| Settings window open, untouched | 0.2 % | 26 MB |
+| Applying a complete style every second | 2 % | 30 MB |
+| Dragging a slider nonstop | 3 % | 33 MB |
+
+Ten seconds after closing Settings: 0.1 % and 23 MB.
+
+**How it was measured:** version 1.1.0 on a Ryzen 7 9800X3D (16 threads) with two 1080p displays and Windows 11 25H2, using the same formulas as Task Manager. Near-default settings, no pinned apps, no other apps on that desktop. Averages of several 10 to 30 second runs, rounded.
+
+It is a reference, not a promise. A slower processor will show higher percentages, and open apps, music, more displays, widgets or background animations add to them. Counting memory shared with other programs, the total is 54 MB idle and up to 82 MB while changing settings.
+
 ## Screenshots
 
 **Taskbar styles**
 
-<img src="imagenes/barras.png" alt="Five taskbar styles">
+<img src="imagenes/en/barras.png" alt="Five taskbar styles">
 
 **Island, clipboard, calendar and timer**
 
-<img src="imagenes/paneles.png" alt="Island, clipboard, calendar and timer panels">
+<img src="imagenes/en/paneles.png" alt="Island, clipboard, calendar and timer panels">
 
 **Desktop widgets**
 
-<img src="imagenes/widgets.png" alt="Clocks, music and performance widgets">
+<img src="imagenes/en/widgets.png" alt="Clocks, music and performance widgets">
 
 | Colors and fonts | Island |
 |:---:|:---:|
-| <img src="imagenes/colores.png" alt="Colors and fonts"> | <img src="imagenes/isla.png" alt="Island"> |
+| <img src="imagenes/en/colores.png" alt="Colors and fonts"> | <img src="imagenes/en/isla.png" alt="Island"> |
 | **Settings** | **Installer** |
-| <img src="imagenes/configuracion.png" alt="Settings"> | <img src="imagenes/instalar.png" alt="Installer"> |
+| <img src="imagenes/en/configuracion.png" alt="Settings"> | <img src="imagenes/en/instalar.png" alt="Installer"> |
 
 ## Install
 
