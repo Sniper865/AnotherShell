@@ -23,10 +23,11 @@ AnotherShell trae su propia barra, isla dinámica, menú Inicio, escritorio y co
 - **Inicio y buscador**: tus apps, ajustes, cuentas rápidas y los archivos de todos los discos.
 - **Ventanas**: acoplarlas con diseños y sugerencias, otro Alt + Tab, Win + Tab y escritorios virtuales.
 - **Sonido**: un mezclador con el volumen de cada app y por qué salida o entrada va. Funciona con Voicemeeter.
+- **Juegos**: una biblioteca con los tuyos y un perfil para cada uno: mezcla de sonido, viveza, barra y datos en pantalla. Todo vuelve a su sitio al cerrar el juego.
 - **Portapapeles y capturas**: historial de textos e imágenes, solo en memoria.
 - **Notificaciones**: un historial que nunca se escribe en el disco.
 - **Configuración propia**: pantalla, Wi-Fi, Bluetooth, luz nocturna, apps predeterminadas, programas de inicio, actualizaciones y más.
-- **Tu estilo**: estilos completos, colores, letras, iconos, punteros, widgets y animaciones. Lo que no uses se apaga.
+- **Tu estilo**: estilos completos, colores, letras, iconos, punteros, widgets y animaciones. Lo que no uses se apaga. Guarda todos tus ajustes en un archivo y recupéralos en otro PC.
 
 Algunas de estas funciones solo actúan cuando AnotherShell sustituye al Explorador; con él abierto las sigue atendiendo Windows.
 
@@ -36,16 +37,16 @@ Procesador y memoria tal como los cuenta la pestaña Procesos del Administrador 
 
 | Qué está haciendo | CPU | Memoria |
 |:---|---:|---:|
-| **En reposo** | **0,1 %** | **16 MB** |
-| Ventana de ajustes abierta, sin tocarla | 0,2 % | 26 MB |
-| Aplicando un estilo completo cada segundo | 2 % | 30 MB |
-| Arrastrando un ajuste sin parar | 3 % | 33 MB |
+| **En reposo** | **Menos del 0,1 %** | **14 MB** |
+| Ventana de ajustes abierta, sin tocarla | 0,2 % | 23 MB |
+| Aplicando un estilo completo cada segundo | 2 % | 27 MB |
+| Arrastrando un ajuste sin parar | 3 % | 31 MB |
 
-Diez segundos después de cerrar los ajustes: 0,1 % y 23 MB.
+Diez segundos después de cerrar los ajustes: menos del 0,1 % y 21 MB.
 
-**Cómo se ha medido:** versión 1.1.0 en un Ryzen 7 9800X3D (16 hilos) con dos pantallas 1080p y Windows 11 25H2, con las mismas fórmulas que el Administrador de tareas. Ajustes casi de serie, sin apps fijadas ni otras apps en ese escritorio. Medias de varias pasadas de 10 a 30 segundos, redondeadas.
+**Cómo se ha medido:** versión 1.4.0 en un Ryzen 7 9800X3D (16 hilos) con dos pantallas 1080p y Windows 11 25H2, con las mismas fórmulas que el Administrador de tareas. Ajustes casi de serie, sin apps fijadas ni otras apps en ese escritorio. Medias de varias pasadas de 10 a 30 segundos, redondeadas.
 
-Es una referencia, no una promesa. Un procesador más lento dará porcentajes más altos, y suman las apps abiertas, la música, más pantallas, los widgets o las animaciones de fondo. Contando la memoria que comparte con otros programas, el total es de 54 MB en reposo y hasta 82 MB al cambiar ajustes.
+Es una referencia, no una promesa. Un procesador más lento dará porcentajes más altos, y suman las apps abiertas, la música, más pantallas, los widgets o las animaciones de fondo. Contando la memoria que comparte con otros programas, el total es de 49 MB en reposo y hasta 67 MB al cambiar ajustes.
 
 ## Fotos
 
@@ -56,6 +57,10 @@ Es una referencia, no una promesa. Un procesador más lento dará porcentajes m�
 **Isla, portapapeles, calendario y temporizador**
 
 <img src="imagenes/paneles.png" alt="Paneles de isla, portapapeles, calendario y temporizador">
+
+**Mezclador de volumen y perfil de un juego**
+
+<img src="imagenes/sonido.png" alt="Mezclador de volumen y el perfil de un juego">
 
 **Widgets del escritorio**
 

@@ -1,5 +1,21 @@
 # Changes · Cambios
 
+## 1.4.0
+
+**English**
+
+- Game profiles: choose the sound mix, vibrance, taskbar and on-screen stats for each game. They are applied when the game opens and undone when it closes. Use the gear on each cover in your library.
+- Copy of your settings: save them to a file and restore them later or on another PC. Your current settings are saved first. The file includes the paths of your apps and games.
+- Right-click in Start and search: run as administrator, open file location, pin to Start or the dock, copy the path, uninstall and properties. Ctrl + Shift + Enter runs the selected result as administrator.
+- Fixed: notices from background tasks, such as the new version check, could get lost.
+
+**Español**
+
+- Perfiles por juego: elige la mezcla de sonido, la viveza, la barra y los datos en pantalla de cada juego. Se ponen al abrirlo y se quitan al cerrarlo. Con la rueda de cada portada de tu biblioteca.
+- Copia de tus ajustes: guárdalos en un archivo y recupéralos después o en otro PC. Antes se guardan los que tienes. El archivo lleva las rutas de tus apps y juegos.
+- Clic derecho en Inicio y en el buscador: ejecutar como administrador, abrir su ubicación, fijar en Inicio o en el dock, copiar la ruta, desinstalar y propiedades. Con Ctrl + Mayús + Intro, el resultado elegido se abre como administrador.
+- Arreglado: los avisos de tareas en segundo plano, como el de versión nueva, podían perderse.
+
 ## 1.3.1
 
 **English**

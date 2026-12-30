@@ -23,10 +23,11 @@ AnotherShell gives you its own taskbar, dynamic island, Start menu, desktop and 
 - **Start and search**: your apps, settings, quick sums, and files on every drive.
 - **Windows**: snapping with layouts and suggestions, a new Alt + Tab, Win + Tab and virtual desktops.
 - **Sound**: a mixer with the volume of each app, and which output or input each one uses. Works with Voicemeeter.
+- **Games**: a library with your games, and a profile for each one: sound mix, vibrance, taskbar and on-screen stats. Everything goes back when the game closes.
 - **Clipboard and screenshots**: history with text and images, kept in memory only.
 - **Notifications**: a history that is never written to disk.
 - **Its own settings**: display, Wi-Fi, Bluetooth, night light, default apps, startup apps, updates and more.
-- **Your style**: complete styles, colors, fonts, icons, pointers, widgets and animations. Turn off anything you don't use.
+- **Your style**: complete styles, colors, fonts, icons, pointers, widgets and animations. Turn off anything you don't use. Save all your settings to one file and restore them on another PC.
 
 Some of these features work only when AnotherShell replaces Explorer; with Explorer running, Windows keeps handling them.
 
@@ -36,16 +37,16 @@ CPU and memory as the Processes tab of Task Manager counts them:
 
 | What it is doing | CPU | Memory |
 |:---|---:|---:|
-| **Idle** | **0.1 %** | **16 MB** |
-| Settings window open, untouched | 0.2 % | 26 MB |
-| Applying a complete style every second | 2 % | 30 MB |
-| Dragging a slider nonstop | 3 % | 33 MB |
+| **Idle** | **Under 0.1 %** | **14 MB** |
+| Settings window open, untouched | 0.2 % | 23 MB |
+| Applying a complete style every second | 2 % | 27 MB |
+| Dragging a slider nonstop | 3 % | 31 MB |
 
-Ten seconds after closing Settings: 0.1 % and 23 MB.
+Ten seconds after closing Settings: under 0.1 % and 21 MB.
 
-**How it was measured:** version 1.1.0 on a Ryzen 7 9800X3D (16 threads) with two 1080p displays and Windows 11 25H2, using the same formulas as Task Manager. Near-default settings, no pinned apps, no other apps on that desktop. Averages of several 10 to 30 second runs, rounded.
+**How it was measured:** version 1.4.0 on a Ryzen 7 9800X3D (16 threads) with two 1080p displays and Windows 11 25H2, using the same formulas as Task Manager. Near-default settings, no pinned apps, no other apps on that desktop. Averages of several 10 to 30 second runs, rounded.
 
-It is a reference, not a promise. A slower processor will show higher percentages, and open apps, music, more displays, widgets or background animations add to them. Counting memory shared with other programs, the total is 54 MB idle and up to 82 MB while changing settings.
+It is a reference, not a promise. A slower processor will show higher percentages, and open apps, music, more displays, widgets or background animations add to them. Counting memory shared with other programs, the total is 49 MB idle and up to 67 MB while changing settings.
 
 ## Screenshots
 
@@ -56,6 +57,10 @@ It is a reference, not a promise. A slower processor will show higher percentage
 **Island, clipboard, calendar and timer**
 
 <img src="imagenes/en/paneles.png" alt="Island, clipboard, calendar and timer panels">
+
+**Volume mixer and game profile**
+
+<img src="imagenes/en/sonido.png" alt="Volume mixer and the profile of a game">
 
 **Desktop widgets**
 
