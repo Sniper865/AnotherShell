@@ -1,5 +1,21 @@
 # Changes · Cambios
 
+## 1.6.0
+
+**English**
+
+- Desktop profiles: save wallpaper, colors, bar, island and widgets together and switch between them with the arrows and Enter. Right-click the desktop, or set a shortcut. What you had before switching is kept.
+- Display and wallpaper is new: a map of your displays, lists instead of arrows, and a separate window to keep or revert each change. A resolution goes back by itself if you don't answer.
+- When a name does not fit, hovering shows it in full, in Start and in every menu and panel.
+- Windows Defender has its own panel: status, protections, threats found, scans and definitions.
+
+**Español**
+
+- Perfiles de escritorio: guarda fondo, colores, barra, isla y widgets juntos y cambia de uno a otro con las flechas e Intro. Clic derecho en el escritorio, o con un atajo. Lo que tenías antes de cambiar se conserva.
+- Pantalla y fondo es nueva: un mapa de tus pantallas, listas en vez de flechas y una ventana aparte para conservar o revertir cada cambio. Una resolución vuelve sola si no contestas.
+- Cuando un nombre no cabe, al ponerte encima sale entero, en Inicio y en todos los menús y paneles.
+- Windows Defender tiene su propio panel: estado, protecciones, amenazas encontradas, análisis y definiciones.
+
 ## 1.5.9
 
 **English**
