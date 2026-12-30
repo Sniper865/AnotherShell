@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.5.7
+
+**English**
+
+- The Windows key opens Start with Task Manager, or any program opened as administrator, in front. So do its shortcuts: Win+E, D, I, R, V, X, N, Tab and the numbers.
+- Ctrl+Esc opens Start too.
+
+**Español**
+
+- La tecla Windows abre Inicio con el Administrador de tareas, o cualquier programa abierto como administrador, delante. También funcionan sus atajos: Win+E, D, I, R, V, X, N, Tab y los números.
+- Ctrl+Esc también abre Inicio.
+
 ## 1.5.6
 
 **English**
