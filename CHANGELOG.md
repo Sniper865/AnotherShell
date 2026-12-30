@@ -1,5 +1,19 @@
 # Changes · Cambios
 
+## 1.5.6
+
+**English**
+
+- Minimized windows of programs opened as administrator come back when you click them. Closing and minimizing them from the shell works too.
+- The Thread island opens with the pointer resting on it, or against the edge of the screen, without flickering.
+- Uses less processor at rest: the bar is only redrawn when what it shows changes, and the island keeps what does not move already drawn.
+
+**Español**
+
+- Las ventanas minimizadas de programas abiertos como administrador vuelven al pulsarlas. También se pueden cerrar y minimizar desde el shell.
+- La isla Hilo se abre con el ratón encima, o pegado al borde de la pantalla, sin parpadear.
+- Gasta menos procesador en reposo: la barra solo se redibuja si cambia lo que enseña, y la isla guarda dibujado lo que no se mueve.
+
 ## 1.5.5
 
 **English**
