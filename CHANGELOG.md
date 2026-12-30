@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.5.1
+
+**English**
+
+- Fixed: while choosing a file (for example, when adding a game), the bar, Start and everything else froze. Confirmation messages did the same. Everything keeps working now.
+
+**Español**
+
+- Corregido: mientras elegías un archivo (por ejemplo, al añadir un juego), la barra, Inicio y todo lo demás se quedaban parados. Con los avisos de confirmación pasaba lo mismo. Ahora todo sigue funcionando.
+
 ## 1.5.0
 
 **English**
