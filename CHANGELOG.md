@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.6.1
+
+**English**
+
+- The Defender panel says when its service is stopped or disabled, instead of offering scans that cannot run, and gives the exact reason when something fails.
+- Programs opened as administrator from the panels now let Windows ask its questions instead of being cancelled silently.
+
+**Español**
+
+- El panel de Defender dice cuándo su servicio está parado o desactivado, en vez de ofrecer análisis que no pueden funcionar, y da el motivo exacto si algo falla.
+- Lo que se abre como administrador desde los paneles deja que Windows pregunte lo que necesite, en vez de quedar cancelado sin avisar.
+
 ## 1.6.0
 
 **English**
