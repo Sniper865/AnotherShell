@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.5.5
+
+**English**
+
+- Uses less memory after opening panels: a few seconds after closing them it gives back what they used (in our tests, from 22 to 17 MB after closing Customize).
+- The process list now counts memory like Task Manager does. It used to add what programs share with each other, so everything looked bigger.
+
+**Español**
+
+- Gasta menos memoria después de abrir paneles: unos segundos después de cerrarlos devuelve lo que usaban (en nuestras pruebas, de 22 a 17 MB al cerrar Personalizar).
+- La lista de procesos cuenta la memoria como el Administrador de tareas. Antes sumaba también lo que los programas comparten entre sí, y todo parecía más grande.
+
 ## 1.5.4
 
 **English**
