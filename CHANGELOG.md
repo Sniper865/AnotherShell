@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.5.3
+
+**English**
+
+- 19% smaller: the installer goes from 6.3 to 5.1 MB, and it draws just as fast.
+- Uses less processor at rest: the island no longer keeps measuring and redrawing when a song is open but nothing is sounding, and with several screens it measures only once.
+
+**Español**
+
+- Ocupa un 19 % menos: el instalador pasa de 6,3 a 5,1 MB, y dibuja igual de rápido.
+- Gasta menos procesador en reposo: la isla ya no sigue midiendo y redibujando cuando hay una canción abierta pero no suena nada, y con varias pantallas mide una sola vez.
+
 ## 1.5.2
 
 **English**
