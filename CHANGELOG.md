@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.5.0
+
+**English**
+
+- Update from AnotherShell itself: when there is a new version, "Update now" downloads it from GitHub, checks that it is exactly the published file and installs it. Nothing is downloaded until you ask.
+- The Microsoft Store, Calculator and other apps that needed Explorer now open without it. Nothing extra stays running once you close them.
+
+**Español**
+
+- Actualizar desde el propio AnotherShell: cuando hay una versión nueva, «Actualizar ahora» la descarga de GitHub, comprueba que es exactamente la publicada y la instala. No descarga nada hasta que se lo pides.
+- La Microsoft Store, la Calculadora y otras apps que necesitaban el Explorador ya se abren sin él. Al cerrarlas no queda nada de más funcionando.
+
 ## 1.4.1
 
 **English**

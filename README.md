@@ -84,7 +84,7 @@ The installer is not digitally signed yet, so Windows SmartScreen may show a war
 Get-FileHash .\AnotherShell-Setup.exe
 ```
 
-To update, open the new installer. Your settings are kept.
+**To update**, look for a new version in Customize > System > Advanced and choose **Update now**: it downloads it from here, checks it and installs it. You can also open the new installer yourself. Your settings are kept.
 
 **Requirements:** Windows 11, 64-bit. So far it has only been tested on version 25H2.
 
@@ -94,11 +94,11 @@ To update, open the new installer. Your settings are kept.
 - If it fails to start twice in a row, Explorer comes back by itself.
 - If you can't reach the settings: press Ctrl + Alt + Del, sign out, and hold **Shift** while you sign in.
 
-Without Explorer, the Windows Settings app, the Store and some Store apps don't open.
+Without Explorer your apps still open, including the Microsoft Store and Calculator; the first one takes a couple of seconds. AnotherShell's own settings open instead of Windows Settings.
 
 ## Privacy
 
-No account, no ads and no telemetry. It goes online only for features that need it: lyrics (sends the song title and artist to lrclib.net), weather (sends the city you choose to open-meteo.com), the speed test (Cloudflare) and the new version notice (asks GitHub for the latest version; off by default). Your settings stay on your PC, in `%USERPROFILE%\.anothershell`.
+No account, no ads and no telemetry. It goes online only for features that need it: lyrics (sends the song title and artist to lrclib.net), weather (sends the city you choose to open-meteo.com), the speed test (Cloudflare) and the new version notice (asks GitHub for the latest version; off by default, and it only downloads it if you ask). Your settings stay on your PC, in `%USERPROFILE%\.anothershell`.
 
 ## License
 
