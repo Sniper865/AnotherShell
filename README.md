@@ -84,7 +84,7 @@ The installer is not digitally signed yet, so Windows SmartScreen may show a war
 Get-FileHash .\AnotherShell-Setup.exe
 ```
 
-**To update**, look for a new version in Customize > System > Advanced and choose **Update now**: it downloads it from here, checks it and installs it. You can also open the new installer yourself. Your settings are kept.
+**To update**, open Customize: your version is at the bottom left. When there is a newer one it turns green and says **Update available**; click it and it is downloaded from here, checked and installed. You can also open the new installer yourself. Your settings are kept.
 
 **Requirements:** Windows 11, 64-bit. So far it has only been tested on version 25H2.
 
@@ -98,7 +98,7 @@ Without Explorer your apps still open, including the Microsoft Store and Calcula
 
 ## Privacy
 
-No account, no ads and no telemetry. It goes online only for features that need it: lyrics (sends the song title and artist to lrclib.net), weather (sends the city you choose to open-meteo.com), the speed test (Cloudflare) and the new version notice (asks GitHub for the latest version; off by default, and it only downloads it if you ask). Your settings stay on your PC, in `%USERPROFILE%\.anothershell`.
+No account, no ads and no telemetry. It goes online only for features that need it: lyrics (sends the song title and artist to lrclib.net), weather (sends the city you choose to open-meteo.com), the speed test (Cloudflare) and the new version notice (asks GitHub for the latest version at startup and once a day; you can turn it off, and it only downloads it if you ask). Your settings stay on your PC, in `%USERPROFILE%\.anothershell`.
 
 ## License
 

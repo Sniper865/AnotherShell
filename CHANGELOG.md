@@ -1,5 +1,19 @@
 # Changes · Cambios
 
+## 1.5.2
+
+**English**
+
+- Your version is now at the bottom left of Customize. Click it to check for updates; when there is one it turns green and says "Update available", and another click installs it.
+- It also checks at startup and once a day. This is now on by default: it only asks GitHub which version is the latest. You can turn it off in Customize > System > Advanced.
+- Fixed: the new version notice never appeared, so "Update now" could not be used. **If you have an earlier version, update this once by opening the installer.**
+
+**Español**
+
+- Tu versión está ahora abajo a la izquierda en Personalizar. Púlsala para buscar actualizaciones; si hay una, se pone verde y dice «Actualización disponible», y al pulsarla otra vez la instala.
+- También lo comprueba al iniciar y una vez al día. Ahora viene encendido: solo pregunta a GitHub cuál es la última versión. Se apaga en Personalizar > Sistema > Avanzado.
+- Corregido: el aviso de versión nueva no llegaba a salir, así que «Actualizar ahora» no se podía usar. **Si tienes una versión anterior, esta vez actualiza abriendo el instalador.**
+
 ## 1.5.1
 
 **English**

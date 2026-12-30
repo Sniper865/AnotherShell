@@ -84,7 +84,7 @@ El instalador aún no va firmado, así que SmartScreen puede avisarte. Cada vers
 Get-FileHash .\AnotherShell-Setup.exe
 ```
 
-**Para actualizar**, busca una versión nueva en Personalizar > Sistema > Avanzado y pulsa **Actualizar ahora**: la descarga de aquí, la comprueba y la instala. También puedes abrir el instalador nuevo a mano. Tus ajustes se conservan.
+**Para actualizar**, abre Personalizar: abajo a la izquierda está tu versión. Si hay otra se pone verde y dice **Actualización disponible**; al pulsarla la descarga de aquí, la comprueba y la instala. También puedes abrir el instalador nuevo a mano. Tus ajustes se conservan.
 
 **Requisitos:** Windows 11 de 64 bits. De momento solo se ha probado en la versión 25H2.
 
@@ -98,7 +98,7 @@ Sin el Explorador, tus apps se abren igual, también la Microsoft Store y la Cal
 
 ## Privacidad
 
-Sin cuenta, sin anuncios y sin telemetría. Solo se conecta para lo que lo necesita: la letra (manda título y artista a lrclib.net), el tiempo (manda la ciudad que elijas a open-meteo.com), la prueba de velocidad (Cloudflare) y el aviso de versiones nuevas (pregunta a GitHub cuál es la última; viene apagado, y solo la descarga si se lo pides). Tus ajustes se quedan en tu equipo, en `%USERPROFILE%\.anothershell`.
+Sin cuenta, sin anuncios y sin telemetría. Solo se conecta para lo que lo necesita: la letra (manda título y artista a lrclib.net), el tiempo (manda la ciudad que elijas a open-meteo.com), la prueba de velocidad (Cloudflare) y el aviso de versiones nuevas (al iniciar y una vez al día pregunta a GitHub cuál es la última; se puede apagar, y solo la descarga si se lo pides). Tus ajustes se quedan en tu equipo, en `%USERPROFILE%\.anothershell`.
 
 ## Licencia
 
