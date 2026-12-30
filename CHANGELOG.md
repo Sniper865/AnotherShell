@@ -1,5 +1,23 @@
 # Changes · Cambios
 
+## 1.5.9
+
+**English**
+
+- The Fn keys work without Explorer: previous, play or pause, next, stop, calculator, mail, browser and files. Previous restarts the song if it has been playing for a while.
+- Store apps are more reliable to open the first time, and the island tells you while they start.
+- AnotherShell no longer closes when the sound panel is reopened quickly with Voicemeeter.
+- Alt+Tab is ours too with a program opened as administrator in front.
+- Start and Customize no longer stutter when they open for the first time.
+
+**Español**
+
+- Las teclas de Fn funcionan sin el Explorador: anterior, pausa, siguiente, parar, calculadora, correo, navegador y archivos. Anterior reinicia la canción si ya lleva un rato.
+- Las apps de la Tienda se abren con más seguridad a la primera, y la isla avisa mientras arrancan.
+- AnotherShell ya no se cierra al volver a abrir deprisa el panel de sonido con Voicemeeter.
+- Alt+Tab también es el nuestro con un programa de administrador delante.
+- Inicio y Personalizar ya no dan tirones la primera vez que se abren.
+
 ## 1.5.8
 
 **English**
