@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.4.1
+
+**English**
+
+- Fixed: with Location turned off, opening the network settings could make Windows show a "Location has been turned off" message.
+- Fixed: the Location switch looked on even when Windows had it blocked. It now says so, and turning it on works for the whole PC.
+
+**Español**
+
+- Arreglado: con la Ubicación apagada, abrir los ajustes de red podía hacer que Windows sacara el aviso «La ubicación se ha desactivado».
+- Arreglado: el interruptor de Ubicación parecía encendido aunque Windows la tuviera prohibida. Ahora lo dice, y encenderla vale para todo el equipo.
+
 ## 1.4.0
 
 **English**
