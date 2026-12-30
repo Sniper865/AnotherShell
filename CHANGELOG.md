@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.5.8
+
+**English**
+
+- Panels open and close smoothly. Start and Customize, the largest ones, skipped frames while moving.
+
+**Español**
+
+- Los paneles se abren y se cierran con fluidez. Inicio y Personalizar, los más grandes, se saltaban cuadros al moverse.
+
 ## 1.5.7
 
 **English**
