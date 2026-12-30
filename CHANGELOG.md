@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.5.4
+
+**English**
+
+- Background apps now show their name when you hover over their icon, both behind the arrow and on the bar.
+
+**Español**
+
+- Las apps en segundo plano dicen su nombre al pasar el ratón por su icono, tanto tras la flecha como en la barra.
+
 ## 1.5.3
 
 **English**
