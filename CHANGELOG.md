@@ -1,5 +1,23 @@
 # Changes · Cambios
 
+## 1.7.1
+
+**English**
+
+- The DualSense battery now shows over Bluetooth, in the card, the Batteries widget and the controller panel. Games don't notice: the controller stays in its normal mode.
+- With a single device, the Batteries widget shows its full name.
+- The bar rises under the mouse again. After hiding itself once and turning that option off, it stayed flat until AnotherShell was restarted, and the magnifier on its buttons stopped following the mouse.
+- Questions such as "Shut down the PC now?" use AnotherShell's own window instead of the classic Windows one.
+- "Without Explorer: it comes back by itself in 5 minutes" no longer shows every time you sign in. It only belongs to the five-minute trial.
+
+**Español**
+
+- Ya sale la batería del DualSense por Bluetooth, en la tarjeta, en el widget Baterías y en el panel del mando. Los juegos no lo notan: el mando sigue en su modo normal.
+- Con un solo aparato, el widget Baterías enseña su nombre entero.
+- La barra vuelve a levantarse bajo el ratón. Si se había escondido sola y luego se quitaba esa opción, se quedaba plana hasta reiniciar AnotherShell, y la lupa de sus botones dejaba de seguir al ratón.
+- Las preguntas como «¿Apagar el equipo ahora?» salen en una ventana propia de AnotherShell, no en la clásica de Windows.
+- «Sin el Explorador: vuelve solo en 5 minutos» ya no sale cada vez que entras. Solo es de la prueba de cinco minutos.
+
 ## 1.7.0
 
 **English**
