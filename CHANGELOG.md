@@ -1,5 +1,19 @@
 # Changes · Cambios
 
+## 1.7.2
+
+**English**
+
+- Every style section has a Reset button at the top: taskbar, island, Start, Alt + Tab, widgets, cursor and the rest. It asks first and leaves that section as it was when installed.
+- The one in Styles resets the whole look at once. Your notes, photos, cities, games and profiles are not touched.
+- Closing AnotherShell leaves only Windows. Before, it opened again on top of Explorer and you ended up with two taskbars.
+
+**Español**
+
+- Cada sección de aspecto tiene arriba un botón Restablecer: barra de tareas, isla, Inicio, Alt + Tab, widgets, cursor y las demás. Pregunta antes y deja esa sección como recién instalada.
+- El de Estilos restablece todo el aspecto de una vez. Tus notas, fotos, ciudades, juegos y perfiles no se tocan.
+- Al cerrar AnotherShell queda solo Windows. Antes se abría otra vez encima del Explorador y salían dos barras.
+
 ## 1.7.1
 
 **English**
