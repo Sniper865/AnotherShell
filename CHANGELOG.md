@@ -1,5 +1,25 @@
 # Changes · Cambios
 
+## 1.7.0
+
+**English**
+
+- New taskbar style, Like Windows, dark and light: Start, search and your apps together in the center, with AnotherShell's options. Pick another style and your previous layout comes back.
+- New Start menu: pinned apps, recommended with when you used them, all apps from A to Z with letters to jump, and a column with the time and your folders. The previous grid is still available in Customize. Shutting down now takes two steps.
+- A card with the name and battery appears when headphones, a controller, a mouse or a keyboard connect over Bluetooth. The battery is shown only if the device reports it.
+- Four new widgets: batteries, reminders, countdown and photos.
+- Music visualizer on the desktop background, in four shapes. Off by default.
+- A short tour the first time you open AnotherShell. You can also open it from Customize, Advanced.
+
+**Español**
+
+- Estilo de barra nuevo, Como Windows, oscuro y claro: inicio, buscador y tus apps juntos en el centro, con las opciones de AnotherShell. Si eliges otro estilo, vuelve el reparto que tenías.
+- Menú de inicio nuevo: apps fijadas, recomendado con cuándo lo usaste, todas las apps de la A a la Z con letras para saltar y una columna con la hora y tus carpetas. La rejilla de antes sigue en Personalizar. Apagar va ahora en dos pasos.
+- Al conectar por Bluetooth unos auriculares, un mando, un ratón o un teclado sale una tarjeta con su nombre y su batería. La batería solo se ve si el aparato la dice.
+- Cuatro widgets nuevos: baterías, recordatorios, cuenta atrás y fotos.
+- Visualizador de música en el fondo del escritorio, con cuatro formas. Viene apagado.
+- Un recorrido corto la primera vez que abres AnotherShell. También se abre desde Personalizar, Avanzado.
+
 ## 1.6.3
 
 **English**
