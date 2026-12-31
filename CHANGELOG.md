@@ -1,5 +1,25 @@
 # Changes · Cambios
 
+## 1.7.3
+
+**English**
+
+- Choosing an image, a game, a folder or a settings backup now opens AnotherShell's own picker, with thumbnails, search and your usual places, instead of the Windows one.
+- Cursor trails last as long as they should. They barely faded, so they grew very long, some looked frozen and they kept using the processor.
+- Thick, long trails no longer slow the PC down: drawing them costs over ten times less.
+- The Bubbles style has truly round bubbles, darker glass and more room.
+- “Quit AnotherShell” is no longer in the right-click menus, so it is not pressed by accident. It stays in Customize, System.
+- When scrolling in Customize, previews no longer show over the title.
+
+**Español**
+
+- Al elegir una imagen, un juego, una carpeta o una copia de los ajustes sale un selector propio, con miniaturas, buscador y tus sitios de siempre, en lugar del de Windows.
+- Los rastros del cursor duran lo que deben. Casi no se borraban: se hacían larguísimos, algunos parecían parados y seguían gastando procesador.
+- Los rastros gruesos y largos ya no atascan el equipo: dibujarlos cuesta más de diez veces menos.
+- El estilo Burbujas tiene burbujas redondas de verdad, cristal más oscuro y más aire.
+- «Salir de AnotherShell» ya no está en los menús del clic derecho, para no pulsarlo sin querer. Sigue en Personalizar, Sistema.
+- Al bajar en Personalizar, las muestras ya no se ven por encima del título.
+
 ## 1.7.2
 
 **English**
