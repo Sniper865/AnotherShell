@@ -1,5 +1,19 @@
 # Changes · Cambios
 
+## 1.7.5
+
+**English**
+
+- Lower processor use while music plays: a song title too long for the bar redrew the whole bar 30 times per second on every display. Now only the title is redrawn, over ten times cheaper.
+- The title no longer scrolls when the song is paused or a full-screen game covers it.
+- Switching windows does less work.
+
+**Español**
+
+- Menos consumo de procesador con música: un título que no cabía en la barra la redibujaba entera 30 veces por segundo en cada pantalla. Ahora solo se redibuja el título, más de diez veces más barato.
+- El título ya no pasa con la canción en pausa ni cuando lo tapa un juego a pantalla completa.
+- Cambiar de ventana hace menos trabajo.
+
 ## 1.7.4
 
 **English**
