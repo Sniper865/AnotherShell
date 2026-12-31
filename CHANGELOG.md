@@ -1,5 +1,19 @@
 # Changes · Cambios
 
+## 1.7.4
+
+**English**
+
+- You can choose which display is the main one: open Display and wallpaper, press the display and then “Use as main”. It asks whether to keep the change, and goes back by itself if you don't answer.
+- You can turn HDR on and off for each display, in the same place. If a display does not support it, it says so.
+- Desktop widgets follow the change of display instead of ending up out of place.
+
+**Español**
+
+- Ya puedes elegir qué pantalla es la principal: abre Pantalla y fondo, pulsa la pantalla y luego «Usar como principal». Pregunta si se conserva el cambio y, si no contestas, vuelve solo a como estaba.
+- Puedes activar y desactivar el HDR de cada pantalla, en el mismo sitio. Si una pantalla no lo admite, lo dice.
+- Los widgets del escritorio siguen el cambio de pantalla en vez de quedar descolocados.
+
 ## 1.7.3
 
 **English**
