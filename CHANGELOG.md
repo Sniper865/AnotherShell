@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.6.2
+
+**English**
+
+- The Games panel shows all its covers as it opens, instead of two first and the rest a second later.
+
+**Español**
+
+- El panel de Juegos enseña todas las portadas al abrirse, en vez de dos primero y el resto al segundo.
+
 ## 1.6.1
 
 **English**
