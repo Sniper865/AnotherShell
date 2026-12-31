@@ -1,5 +1,31 @@
 # Changes · Cambios
 
+## 1.8.0
+
+**English**
+
+- **Display**: rotate, drag the displays to arrange them, change the scale, extend, duplicate or use only one, SDR brightness while HDR is on, identify, and calibrate color. Every change asks before keeping it, and goes back by itself if you don't answer.
+- **Graphics**: choose the GPU for each program, hardware-accelerated scheduling, optimizations for windowed games, variable refresh rate and Auto HDR.
+- **Printers**: add, remove, set the default, open the queue and print a test page.
+- **Notifications**: do not disturb, always or at set hours, and notifications by app.
+- **Look of Windows**: accent color, lock screen, themes, and install or remove fonts.
+- **Accessibility**: text size, high contrast, color filters, mono audio and captions.
+- **Privacy**: who uses the microphone, camera and location, and when; other permissions, diagnostic data and drive encryption.
+- **Power and more**: hibernate, fast startup, automatic cleanup, Remote Desktop, touchpad, AutoPlay and activation.
+- What your PC doesn't have isn't shown.
+
+**Español**
+
+- **Pantalla**: girar, ordenar las pantallas arrastrándolas, cambiar el tamaño de todo, extender, duplicar o usar solo una, brillo de lo normal con el HDR encendido, identificar y calibrar el color. Cada cambio pregunta antes de quedarse, y si no contestas vuelve solo.
+- **Gráficos**: qué gráfica usa cada programa, programación por hardware, mejoras de los juegos en ventana, refresco variable y HDR automático.
+- **Impresoras**: añadir, quitar, elegir la predeterminada, ver la cola e imprimir una página de prueba.
+- **Avisos**: No molestar, siempre o a unas horas, y avisos de cada app.
+- **Aspecto de Windows**: color, pantalla de bloqueo, temas, e instalar o quitar tipos de letra.
+- **Accesibilidad**: tamaño del texto, contraste alto, filtros de color, sonido mono y subtítulos.
+- **Privacidad**: quién usa el micrófono, la cámara y la ubicación, y cuándo; otros permisos, datos de diagnóstico y cifrado del disco.
+- **Energía y más**: hibernar, inicio rápido, limpieza automática, Escritorio remoto, panel táctil, reproducción automática y activación.
+- Lo que tu equipo no tiene no sale.
+
 ## 1.7.5
 
 **English**
