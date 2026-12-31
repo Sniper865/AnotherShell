@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.6.3
+
+**English**
+
+- The window to keep or revert a change of resolution or wallpaper now shows up. It was missing, so the resolution went back by itself after 15 seconds.
+
+**Español**
+
+- Ya sale la ventana para conservar o revertir un cambio de resolución o de fondo. No se veía, y la resolución volvía sola a los 15 segundos.
+
 ## 1.6.2
 
 **English**
