@@ -1,5 +1,23 @@
 # Changes · Cambios
 
+## 1.9.0
+
+**English**
+
+- **USB drives**: a card appears when you connect one, with buttons to open it and to remove it safely. They're also listed in Settings.
+- **Notifications have their own section**: for each app, choose whether it notifies you, only shows in the list or does nothing, and turn its sound off. Also do not disturb hours, lock screen, how long they stay and Windows tips.
+- **Fixed**: with notifications turned off, the island still said that an app had something new. Now off means off.
+- **Full network settings**: address, DNS (Cloudflare, Google, Quad9, AdGuard or your own, encrypted when possible), turning adapters on or off, public or private network, metered connection, saved Wi-Fi networks, mobile hotspot, airplane mode, VPN, proxy, sharing and network reset.
+- For the network options that need administrator permission, Windows asks before changing them.
+
+**Español**
+
+- **USB**: al conectar uno sale una tarjeta con botones para abrirlo y para quitarlo sin peligro. También están en Configuración.
+- **Las notificaciones tienen su sección**: de cada app eliges si avisa, si solo sale en la lista o nada, y puedes quitarle el sonido. También las horas de No molestar, la pantalla de bloqueo, cuánto duran y los consejos de Windows.
+- **Arreglado**: con las notificaciones apagadas, la isla seguía diciendo que una app tenía algo nuevo. Ahora apagadas es apagadas.
+- **Configuración de red completa**: dirección, DNS (Cloudflare, Google, Quad9, AdGuard o los tuyos, cifrados si se puede), activar o desactivar cada tarjeta, red pública o privada, uso medido, Wi-Fi guardadas, zona con cobertura, modo avión, VPN, proxy, compartir y restablecer la red.
+- Lo de la red que necesita permisos de administrador lo pregunta Windows antes de cambiarlo.
+
 ## 1.8.0
 
 **English**
