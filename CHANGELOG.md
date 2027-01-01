@@ -1,5 +1,21 @@
 # Changes · Cambios
 
+## 1.10.3
+
+**English**
+
+- **Microsoft Store, Calculator and similar apps** open several seconds sooner the first time.
+- **Less CPU under the mouse**: moving it over the bar takes nearly half as much.
+- **Start menu**: icons are kept on disk ready to draw. They show up at once, even the first time after turning on the PC, and are released from memory shortly after closing the menu.
+- **Hidden icons**: when you close a background app its icon goes away at once, and apps without a window no longer take 3 seconds to close. Icons of apps that quit without saying so are removed too.
+
+**Español**
+
+- **Microsoft Store, Calculadora y apps parecidas** se abren varios segundos antes la primera vez.
+- **Menos procesador al pasar el ratón**: por la barra gasta casi la mitad que antes.
+- **Menú Inicio**: los iconos se guardan en el disco listos para dibujarse. Salen al momento, también la primera vez tras encender el equipo, y se sueltan de la memoria poco después de cerrar el menú.
+- **Iconos ocultos**: al cerrar una app en segundo plano su icono se quita al momento, y las que no tienen ventana ya no tardan 3 segundos en cerrarse. También se quitan los iconos de las apps que se van sin avisar.
+
 ## 1.10.2
 
 **English**
