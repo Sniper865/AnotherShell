@@ -1,5 +1,29 @@
 # Changes · Cambios
 
+## 1.10.0
+
+**English**
+
+- **Mouse and keyboard have their own section**: pointer speed and precision, main button, double click, wheel, finding the pointer, key repeat, text cursor and Num Lock.
+- **Languages and keyboards**: add, sort and remove them, change the key layout, and choose or download the Windows language.
+- **Date and time**: set it automatically or by hand, sync it now, choose the time server and time zone, and how dates, times, numbers and units are written.
+- **Sound**: speakers and microphones, which one is used for everything and which for calls, turn them on or off, and change each Windows sound.
+- **Installed programs**: the full list, with search, to uninstall, change or repair.
+- **Windows Update**: pause it, see the history and remove an update, active hours, and optional updates and drivers.
+- **Uses less while music plays**: a long title on the island no longer redraws all of it. In our test, the whole shell uses about a third of what it did.
+- Our menus now open these pages instead of the old Windows dialogs. A few things only Windows has still open there, and say so.
+
+**Español**
+
+- **Ratón y teclado tienen su sección**: velocidad y precisión del puntero, botón principal, doble clic, rueda, encontrar el puntero, repetición de teclas, cursor de escribir y Bloq Num.
+- **Idiomas y teclados**: añadirlos, ordenarlos y quitarlos, cambiar la distribución de las teclas, y elegir o descargar el idioma de Windows.
+- **Fecha y hora**: ponerla sola o a mano, ponerla en hora al momento, elegir el servidor y la zona, y cómo se escriben fechas, horas, números y medidas.
+- **Sonido**: altavoces y micrófonos, cuál se usa para todo y cuál para llamadas, activarlos o desactivarlos, y cambiar cada sonido de Windows.
+- **Programas instalados**: la lista entera, con buscador, para desinstalar, cambiar o reparar.
+- **Windows Update**: pausarlo, ver el historial y quitar una actualización, horas activas, y actualizaciones opcionales y controladores.
+- **Gasta menos con música**: un título largo en la isla ya no la redibuja entera. En nuestra prueba, el shell completo gasta más o menos un tercio que antes.
+- Nuestros menús abren estas páginas en vez de las ventanas antiguas de Windows. Lo poco que solo tiene Windows se sigue abriendo allí, y lo dice.
+
 ## 1.9.0
 
 **English**
