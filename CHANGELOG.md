@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.10.1
+
+**English**
+
+- **Fixed**: PowerShell and other programs could open in a temporary folder after an update. They now start from System32, as with Windows Explorer, also when run as administrator.
+
+**Español**
+
+- **Arreglado**: tras una actualización, PowerShell y otros programas podían abrirse en una carpeta temporal. Ahora parten de System32, como con el Explorador de Windows, también al ejecutarlos como administrador.
+
 ## 1.10.0
 
 **English**
