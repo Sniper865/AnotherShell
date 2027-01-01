@@ -1,5 +1,21 @@
 # Changes · Cambios
 
+## 1.10.2
+
+**English**
+
+- **Vertical displays, taskbar**: pieces no longer overlap and apps keep a good size. The song gets shorter and, if there still isn't room, the least needed buttons hide on that display only. Start, apps, volume, control center, settings and clock always stay.
+- **Vertical displays, window layouts**: the layouts are now rows instead of columns, drawn with the shape of the display. Dragging a window to a side fills the top or bottom half.
+- Moving a window to a display in the other orientation with Win + Shift + arrow turns its place too.
+- **Full screen**: when a maximized browser puts a video in full screen, the bar hides right away, and comes back right away when you leave it.
+
+**Español**
+
+- **Pantallas en vertical, barra**: las piezas ya no se pisan y las apps conservan un buen tamaño. La canción se acorta y, si aun así no cabe, los botones menos necesarios se esconden solo en esa pantalla. Inicio, apps, volumen, centro de control, ajustes y reloj se quedan siempre.
+- **Pantallas en vertical, colocar ventanas**: los diseños son filas en vez de columnas, dibujados con la forma de la pantalla. Al arrastrar una ventana a un lado ocupa la mitad de arriba o la de abajo.
+- Al pasar una ventana con Win + Mayús + flecha a una pantalla puesta de la otra manera, su sitio también se gira.
+- **Pantalla completa**: cuando un navegador maximizado pone un vídeo a pantalla completa, la barra se esconde al momento, y vuelve al momento al salir.
+
 ## 1.10.1
 
 **English**
