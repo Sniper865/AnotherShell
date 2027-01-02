@@ -1,5 +1,23 @@
 # Changes · Cambios
 
+## 1.10.4
+
+**English**
+
+- **Notifications without Explorer**: messages from tray icons now appear in the island. They used to be lost.
+- Windows notifications appear there too without having to save them in the list, as long as Windows lets programs read them. If it doesn't, turning notifications on offers to fix it.
+- **New alert sounds**: Smooth, Glass, Drop, Wood and Bell, or the Windows one. Choose it in Settings, Notifications. The timer, breaks and reminders use it too.
+- **Windows sounds**: a full set of our own for errors, warnings, devices, battery, sign-in and the recycle bin. Choose it in Settings, Sound, Windows sounds. Uninstalling brings yours back.
+- Plugging in or removing USB devices and a low battery make their sound again without Explorer, with whichever set you use.
+
+**Español**
+
+- **Notificaciones sin el Explorador**: los mensajes de los iconos ocultos salen en la isla. Antes se perdían.
+- Las notificaciones de Windows también salen ahí sin tener que guardarlas en la lista, siempre que Windows deje leerlas. Si no deja, al encender las notificaciones se ofrece a arreglarlo.
+- **Sonidos de aviso nuevos**: Suave, Cristal, Gota, Madera y Campana, o el de Windows. Se elige en Configuración, Notificaciones. También los usan el temporizador, las pausas y los recordatorios.
+- **Sonidos de Windows**: un conjunto propio completo para errores, avisos, aparatos, batería, entrada y papelera. Se elige en Configuración, Sonido, Sonidos de Windows. Al desinstalar vuelven los tuyos.
+- Conectar o quitar aparatos USB y la batería baja vuelven a sonar sin el Explorador, con el conjunto que uses.
+
 ## 1.10.3
 
 **English**
