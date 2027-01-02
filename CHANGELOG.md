@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.10.8
+
+**English**
+
+- **Windows Hello in Accounts**: see whether your PIN is set and whether this PC supports face or fingerprint, and open the Windows page to change them, also without Explorer. AnotherShell never sees your PIN.
+- **Two new switches**: sign in only with Windows Hello, and lock the PC when your paired phone moves away.
+
+**Español**
+
+- **Windows Hello en Cuentas**: se ve si tienes PIN y si el equipo admite cara o huella, y se abre la página de Windows para cambiarlos, también sin el Explorador. AnotherShell nunca ve tu PIN.
+- **Dos interruptores nuevos**: entrar solo con Windows Hello y bloquear el equipo cuando se aleja tu móvil emparejado.
+
 ## 1.10.7
 
 **English**
