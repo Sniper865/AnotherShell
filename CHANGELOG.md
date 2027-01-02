@@ -1,5 +1,15 @@
 # Changes · Cambios
 
+## 1.10.7
+
+**English**
+
+- **Hidden icons panel**: it stays open after clicking an icon, so you can double click or try another one. It closes when a program opens, when you click another window, or from its arrow.
+
+**Español**
+
+- **Panel de iconos ocultos**: se queda abierto al pulsar un icono, para poder hacer doble clic o probar con otro. Se cierra cuando se abre un programa, al pulsar en otra ventana o desde su flecha.
+
 ## 1.10.6
 
 **English**
