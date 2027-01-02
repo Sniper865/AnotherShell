@@ -1,5 +1,23 @@
 # Changes · Cambios
 
+## 1.11.0
+
+**English**
+
+- **AnotherFiles**: an optional file manager for the shell. Add it from the installer or from its own section at the bottom of the settings, update it with its own button and remove it whenever you want.
+- **Pause Defender**: real-time protection can be turned off for 5 minutes, 15 minutes or until you turn it on, from the Defender panel. It asks for permission, and timed pauses end by themselves even after a restart.
+- **Music visualizer**: it uses less than half the CPU and looks the same.
+- **Less memory and CPU at rest**: the bar meters only ask for what they show, and the shell gives memory back after starting and when the song changes.
+- **Defender shield**: clicking it opens the Defender panel, also without Explorer.
+
+**Español**
+
+- **AnotherFiles**: un gestor de archivos opcional para el shell. Se añade desde el instalador o desde su propia sección, al final de los ajustes; se actualiza con su botón y se quita cuando quieras.
+- **Pausar Defender**: la protección en tiempo real se puede apagar 5 minutos, 15 minutos o hasta que la enciendas, desde el panel de Defender. Pide permiso, y las pausas con tiempo acaban solas aunque reinicies.
+- **Fondo de música**: gasta menos de la mitad de procesador y se ve igual.
+- **Menos memoria y procesador en reposo**: los medidores de la barra solo preguntan por lo que enseñan, y el shell devuelve memoria después de arrancar y al cambiar de canción.
+- **Escudo de Defender**: al pulsarlo se abre el panel de Defender, también sin el Explorador.
+
 ## 1.10.8
 
 **English**
