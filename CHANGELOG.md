@@ -1,5 +1,17 @@
 # Changes · Cambios
 
+## 1.10.6
+
+**English**
+
+- **Less CPU with some players**: an app that keeps reporting its playback state, even when nothing has changed, no longer makes the shell redraw all its windows each time.
+- **Music visualizer, waves and island bars**: they now follow the output where the music really plays, not only the Windows default one. With Voicemeeter or several outputs they could stay still.
+
+**Español**
+
+- **Menos procesador con algunos reproductores**: si una app avisa sin parar de cómo va la reproducción, aunque nada haya cambiado, el shell ya no vuelve a dibujar todas sus ventanas cada vez.
+- **Fondo con audio, olas y barras de la isla**: ahora siguen la salida por la que suena la música de verdad, no solo la predeterminada de Windows. Con Voicemeeter o varias salidas podían quedarse quietas.
+
 ## 1.10.5
 
 **English**
