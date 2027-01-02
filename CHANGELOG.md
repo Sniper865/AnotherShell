@@ -1,5 +1,19 @@
 # Changes · Cambios
 
+## 1.10.5
+
+**English**
+
+- **Battery**: the icon and the charge change as soon as you plug in or unplug. Before, they could take up to a minute.
+- **Desktop**: the box for naming a folder or file is now dark and rounded, with your font, and the old name no longer shows underneath. Ctrl+A selects the whole name.
+- **Tray icons**: double click now reaches the apps, also from the hidden icons panel, so the ones that only open that way do open. Apps that ask where their icon is, such as G HUB, no longer open their menu in the top left corner.
+
+**Español**
+
+- **Batería**: el icono y la carga cambian en cuanto enchufas o desenchufas. Antes podían tardar hasta un minuto.
+- **Escritorio**: el cuadro para poner nombre a una carpeta o archivo ahora es oscuro y redondeado, con tu letra, y el nombre de antes ya no asoma por debajo. Ctrl+A selecciona todo el nombre.
+- **Iconos de las apps**: el doble clic ya les llega, también desde el panel de iconos ocultos, así que las que solo se abren así se abren. Las que preguntan dónde está su icono, como G HUB, ya no sacan su menú en la esquina de arriba a la izquierda.
+
 ## 1.10.4
 
 **English**
